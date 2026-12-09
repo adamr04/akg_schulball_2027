@@ -97,7 +97,7 @@ export const ReservationForm = () => {
           </div>
         </dl>
         <p className="text-center font-semibold">
-          Verein Schulball AkG
+          Verein Schulball des Akademischen Gymnasiums Wien
           <br />
           IBAN: AT102011184050260200
         </p>
